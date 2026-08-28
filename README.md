@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there 👋, I´m Teresa
 
-<!--
-**teresafloresglez/teresafloresglez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student from Spain 🇪🇸 (graduating in 2027), specializing in Networks and Systems.
 
-Here are some ideas to get you started:
+I am passionate about designing robust infrastructures, backend architecture, and diving deep into Cloud/DevOps and Cybersecurity. I love understanding how things work under the hood, from low-level memory management to distributed networks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently looking for a 2027 Graduate Program in SecOps, Cloud, or Systems Engineering!
+
+🛠️ My Tech Stack & Focus Areas:
+Security & Systems: Threat Analysis, Reverse Engineering, TCP/IP, Socket Programming.
+Languages: C, C++, Java, Python, Bash/Shell.
+Backend & Cloud: Quarkus, Docker, Linux, Microservices.
+Currently Learning: CTF & Web Vulnerabilities on TryHackMe 👾.
+📫 How to reach me: www.linkedin.com/in/teresa-flores-gonzalez
